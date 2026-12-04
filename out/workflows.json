@@ -1,0 +1,29 @@
+{
+  "total_count": 2,
+  "workflows": [
+    {
+      "id": 441199475,
+      "node_id": "W_kwDOAs860M4aTCtz",
+      "name": "Ops Inventory",
+      "path": ".github/workflows/ops_inventory.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:39:38.000Z",
+      "updated_at": "2026-12-04T17:39:38.000Z",
+      "url": "https://api.github.com/repos/dondominio/dondns-openwrt/actions/workflows/441199475",
+      "html_url": "https://github.com/dondominio/dondns-openwrt/blob/master/.github/workflows/ops_inventory.yml",
+      "badge_url": "https://github.com/dondominio/dondns-openwrt/workflows/Ops%20Inventory/badge.svg"
+    },
+    {
+      "id": 441189255,
+      "node_id": "W_kwDOAs860M4aTAOH",
+      "name": "Scan Check",
+      "path": ".github/workflows/scan.yml",
+      "state": "active",
+      "created_at": "2026-12-04T17:29:59.000Z",
+      "updated_at": "2026-12-04T17:29:59.000Z",
+      "url": "https://api.github.com/repos/dondominio/dondns-openwrt/actions/workflows/441189255",
+      "html_url": "https://github.com/dondominio/dondns-openwrt/blob/master/.github/workflows/scan.yml",
+      "badge_url": "https://github.com/dondominio/dondns-openwrt/workflows/Scan%20Check/badge.svg"
+    }
+  ]
+}
